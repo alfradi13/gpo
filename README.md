@@ -1,8 +1,7 @@
 # gpo
 Pruebas vulnerabilidad
 
-LICENCIA ZOOMTEXT Y JAWS: https://unadvirtualedu-my.sharepoint.com/:x:/g/personal/fabio_benavides_unad_edu_co/IQBWQmRc9P1IQoY2DhLrXQppAZJvg5miHjTt19liYfsAcUI?e=oRVn4e
-
+LICENCIA ZOOMTEXT Y JAWS:https://unadvirtualedu-my.sharepoint.com/:x:/g/personal/fabio_benavides_unad_edu_co/IQBWQmRc9P1IQoY2DhLrXQppAZJvg5miHjTt19liYfsAcUI?e=IekOQT
 
 IMAGE HP
 https://ftp.ext.hp.com/pub/caps-softpaq/cmit/HPIA.html
